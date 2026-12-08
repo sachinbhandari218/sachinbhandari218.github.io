@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sachin Singh Bhandari — CS (AI &amp; ML) Student &amp; Software Developer</title>
+  <meta name="description" content="Portfolio of Sachin Singh Bhandari — B.Tech CSE (AI & ML) student at Galgotias University building Java, C++, Python, and full-stack web projects." />
+  <meta property="og:title" content="Sachin Singh Bhandari — Developer Portfolio" />
+  <meta property="og:description" content="B.Tech CSE (AI & ML) student passionate about Java, OOP, DSA, SQL, and building practical software projects." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#top" class="brand" aria-label="Sachin Singh Bhandari Home">
+        <span class="brand-mark">&lt;SB/&gt;</span>
+        <span class="brand-name">Sachin Bhandari</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme" title="Switch theme">
+          <span class="theme-icon" id="themeIcon">☀️</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            Open to Software Development Internships
+          </div>
+
+          <h1 id="hero-title" class="hero-title">
+            Hi, I'm <span class="gradient-text">Sachin Singh Bhandari</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            B.Tech CSE (AI &amp; ML) student at <strong>Galgotias University</strong> building a strong foundation in
+            <span class="mono-inline">Java</span>, <span class="mono-inline">C/C++</span>,
+            <span class="mono-inline">DSA</span>, <span class="mono-inline">SQL</span>, and full-stack web apps.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              View Projects
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="https://github.com/sachinbhandari218" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              GitHub Profile
+            </a>
+            <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+          </div>
+
+          <div class="hero-profiles" aria-label="Coding & Social Profiles">
+            <a href="https://github.com/sachinbhandari218" target="_blank" rel="noopener noreferrer" class="profile-chip">GitHub</a>
+            <a href="https://www.linkedin.com/in/sachin-singh-bhandari-354355370" target="_blank" rel="noopener noreferrer" class="profile-chip">LinkedIn</a>
+            <a href="https://leetcode.com/u/SachinBhandari021/" target="_blank" rel="noopener noreferrer" class="profile-chip">LeetCode</a>
+            <a href="https://www.codechef.com/users/vivid_sheep_91" target="_blank" rel="noopener noreferrer" class="profile-chip">CodeChef</a>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Quick Developer Snapshot">
+          <div class="code-window">
+            <div class="code-window-bar">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="code-filename">sachin.profile.json</span>
+            </div>
+            <pre class="code-body"><code>{
+  <span class="key">"name"</span>: <span class="str">"Sachin Singh Bhandari"</span>,
+  <span class="key">"degree"</span>: <span class="str">"B.Tech CSE (AI &amp; ML)"</span>,
+  <span class="key">"university"</span>: <span class="str">"Galgotias University"</span>,
+  <span class="key">"batch"</span>: <span class="str">"2025 - 2029"</span>,
+  <span class="key">"cgpa"</span>: <span class="num">8.33</span>,
+  <span class="key">"coreStack"</span>: [<span class="str">"Java"</span>, <span class="str">"C"</span>, <span class="str">"C++"</span>, <span class="str">"SQL"</span>],
+  <span class="key">"club"</span>: <span class="str">"Robotics Club Member"</span>,
+  <span class="key">"seeking"</span>: <span class="str">"SWE / Dev Internships"</span>
+}</code></pre>
+          </div>
+
+          <div class="quick-stats">
+            <div class="stat-box">
+              <span class="stat-value">8.33</span>
+              <span class="stat-label">Current CGPA</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">4+</span>
+              <span class="stat-label">Built Projects</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">2</span>
+              <span class="stat-label">HCL Certs</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 // About</span>
+          <h2 class="section-title">Building fundamentals, shipping real apps</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-text reveal">
+            <p>
+              I'm a second-year Computer Science Engineering (AI &amp; ML) undergraduate at
+              <strong>Galgotias University</strong> (2025–2029, CGPA 8.33), focused on strengthening my core
+              computer science foundations in <strong>Java, C, C++, Object-Oriented Programming, Data Structures &amp; Algorithms, and SQL/DBMS</strong>.
+            </p>
+            <p>
+              Alongside core coursework and regular problem solving on <strong>LeetCode</strong> and <strong>CodeChef</strong>,
+              I enjoy turning ideas into working software—from full-stack web platforms like <strong>FoodBite</strong> and
+              <strong>BiteClub</strong> to Python developer tooling like <strong>FaultForge</strong>, built with hands-on
+              AI-assisted engineering workflows.
+            </p>
+          </div>
+
+          <div class="glass-card highlights-card reveal">
+            <h3>Current Focus</h3>
+            <ul class="highlight-list">
+              <li>
+                <span class="highlight-bullet">▸</span>
+                <div>
+                  <strong>DSA &amp; Problem Solving</strong>
+                  <p>Practicing algorithms and data structures in Java &amp; C++ on LeetCode and CodeChef.</p>
+                </div>
+              </li>
+              <li>
+                <span class="highlight-bullet">▸</span>
+                <div>
+                  <strong>Backend &amp; Relational Databases</strong>
+                  <p>Designing normalized MySQL/PostgreSQL schemas, JDBC/HikariCP pools, and servlet APIs.</p>
+                </div>
+              </li>
+              <li>
+                <span class="highlight-bullet">▸</span>
+                <div>
+                  <strong>Robotics Club, Galgotias University</strong>
+                  <p>Active member since December 2025 collaborating on hands-on technical initiatives.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 // Technical Skills</span>
+          <h2 class="section-title">Tools &amp; Technologies</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="glass-card skill-card reveal">
+            <div class="skill-icon">☕</div>
+            <h3>Programming Languages</h3>
+            <p class="skill-desc">Strong academic foundation with OOP and problem-solving focus.</p>
+            <div class="tag-group">
+              <span class="tag tag-accent">Java</span>
+              <span class="tag tag-accent">C</span>
+              <span class="tag tag-accent">C++</span>
+              <span class="tag">Python (Basic)</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <div class="skill-icon">🧩</div>
+            <h3>Core CS &amp; Databases</h3>
+            <p class="skill-desc">Foundational computer science concepts and relational data modeling.</p>
+            <div class="tag-group">
+              <span class="tag tag-accent">OOP</span>
+              <span class="tag tag-accent">Data Structures &amp; Algorithms</span>
+              <span class="tag tag-accent">SQL</span>
+              <span class="tag">DBMS</span>
+              <span class="tag">MySQL 8.0</span>
+              <span class="tag">HikariCP / JDBC</span>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <div class="skill-icon">🌐</div>
+            <h3>Web &amp; Application Stack</h3>
+            <p class="skill-desc">Used across deployed projects with AI-assisted development workflows.</p>
+            <div class="tag-group">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">React 18</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">Next.js 14</span>
+              <span class="tag">Jakarta Servlets 6.0</span>
+              <span class="tag">Apache Tomcat 10</span>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <div class="skill-icon">🛠️</div>
+            <h3>Developer Tools &amp; Platforms</h3>
+            <p class="skill-desc">Version control, containerization, and competitive coding platforms.</p>
+            <div class="tag-group">
+              <span class="tag">Git &amp; GitHub</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Maven</span>
+              <span class="tag">Render</span>
+              <span class="tag">LeetCode</span>
+              <span class="tag">CodeChef</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 // Projects</span>
+          <h2 class="section-title">Featured Work</h2>
+          <p class="section-subtitle">Practical applications spanning Java web backends, Next.js interfaces, Python diagnostics, and core C++/Java programs.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" type="button">All Projects</button>
+          <button class="filter-btn" data-filter="web" type="button">Full-Stack &amp; Web</button>
+          <button class="filter-btn" data-filter="ai" type="button">AI &amp; Python</button>
+          <button class="filter-btn" data-filter="academic" type="button">Core Academic</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- FoodBite -->
+          <article class="glass-card project-card featured reveal" data-category="web">
+            <div class="project-top">
+              <span class="project-badge">Featured • Live Deployed</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>FoodBite — Social Recipe Sharing Platform</h3>
+            <p class="project-summary">
+              Full-stack recipe &amp; food-sharing web platform built on Jakarta Servlets 6.0, Apache Tomcat 10, MySQL (HikariCP), and a responsive React 18 + Tailwind CSS interface.
+            </p>
+            <ul class="project-points">
+              <li>Role-based Admin &amp; Chef dashboards, authentication, and 24h food stories</li>
+              <li>Dynamic ingredient builder, live search filters, ratings, comments &amp; follows</li>
+              <li>Deployed live to Render with containerized Java backend</li>
+            </ul>
+            <div class="tag-group">
+              <span class="tag">Java</span>
+              <span class="tag">Jakarta Servlets</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">React 18</span>
+              <span class="tag">Tailwind CSS</span>
+            </div>
+            <div class="project-links">
+              <a href="https://recipe-platform-8m4a.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live Demo ↗</a>
+              <a href="https://github.com/sachinbhandari218/recipe-platform" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub Repo</a>
+            </div>
+          </article>
+
+          <!-- BiteClub -->
+          <article class="glass-card project-card reveal" data-category="web">
+            <div class="project-top">
+              <span class="project-badge">Web App</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>BiteClub — Invite-Only Social Food Diary</h3>
+            <p class="project-summary">
+              Private invite-only social food diary for closed friend circles with gated onboarding, admin approval workflows, and cooking streak tracking.
+            </p>
+            <ul class="project-points">
+              <li>Waiting room route gating for pending applicants and one-click admin approval</li>
+              <li>Daily meal feed with emoji reactions, location/recipe tags, and streak counters</li>
+              <li>PostgreSQL (Supabase RLS) &amp; Firebase Firestore security schemas</li>
+            </ul>
+            <div class="tag-group">
+              <span class="tag">Next.js 14</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">Supabase</span>
+            </div>
+          </article>
+
+          <!-- FaultForge -->
+          <article class="glass-card project-card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="project-badge">Ideathon • Python &amp; AI</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>FaultForge — AI Fault Localization &amp; RCA</h3>
+            <p class="project-summary">
+              Automated software quality and defect localization platform combining Spectrum-Based Fault Localization (Ochiai, Tarantula, D*) with AST analysis and sandboxed pytest validation.
+            </p>
+            <ul class="project-points">
+              <li>Statement-level coverage matrix profiler &amp; hybrid LLM re-ranking</li>
+              <li>Structured root-cause analysis reports, patch generation, and regression checks</li>
+              <li>Interactive Streamlit dashboard and CI/CD-friendly CLI runner</li>
+            </ul>
+            <div class="tag-group">
+              <span class="tag">Python</span>
+              <span class="tag">Pytest</span>
+              <span class="tag">AST</span>
+              <span class="tag">Streamlit</span>
+            </div>
+          </article>
+
+          <!-- Academic Projects -->
+          <article class="glass-card project-card reveal" data-category="academic">
+            <div class="project-top">
+              <span class="project-badge">Core CS</span>
+              <span class="project-year">2025–2026</span>
+            </div>
+            <h3>C++ &amp; Java Academic Suite</h3>
+            <p class="project-summary">
+              Collection of foundational console and data-structure programs focused on clean logic, memory awareness, and object-oriented design.
+            </p>
+            <ul class="project-points">
+              <li><strong>Student Management System:</strong> Structured record management &amp; CRUD logic</li>
+              <li><strong>DSA &amp; Java Labs:</strong> Custom LinkedList, CLI Food Ordering, &amp; DBMS lab queries</li>
+              <li><strong>C++ Mini Apps:</strong> Modular Calculator &amp; Number Guessing Game</li>
+            </ul>
+            <div class="tag-group">
+              <span class="tag">C++</span>
+              <span class="tag">Java</span>
+              <span class="tag">DSA</span>
+              <span class="tag">SQL</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education, Certifications & Activities -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 // Background</span>
+          <h2 class="section-title">Education, Certifications &amp; Activities</h2>
+        </div>
+
+        <div class="timeline-grid">
+          <div class="glass-card reveal">
+            <h3 class="card-heading">Education</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <span class="timeline-date">2025 – 2029</span>
+                <h4>B.Tech, Computer Science Engineering (AI &amp; ML)</h4>
+                <p class="timeline-org">Galgotias University</p>
+                <span class="grade-badge">CGPA: 8.33</span>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <span class="timeline-date">Class XII (PCM)</span>
+                <h4>Senior Secondary Education</h4>
+                <p class="timeline-org">Jawahar Navodaya Vidyalaya</p>
+                <span class="grade-badge">82.4%</span>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <span class="timeline-date">Class X</span>
+                <h4>Secondary Education</h4>
+                <p class="timeline-org">Jawahar Navodaya Vidyalaya</p>
+                <span class="grade-badge">80.00%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="stack-column">
+            <div class="glass-card reveal">
+              <h3 class="card-heading">Certifications</h3>
+              <ul class="cert-list">
+                <li class="cert-item">
+                  <span class="cert-badge">HCL</span>
+                  <div>
+                    <strong>HCL Certification — C Programming Interview Q&amp;A</strong>
+                    <p>Validated conceptual mastery of C syntax, pointers, and interview fundamentals.</p>
+                  </div>
+                </li>
+                <li class="cert-item">
+                  <span class="cert-badge">HCL</span>
+                  <div>
+                    <strong>HCL Certification — C Language</strong>
+                    <p>Completed structured programming training and assessment in C.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="glass-card reveal">
+              <h3 class="card-heading">Campus Activities</h3>
+              <div class="activity-item">
+                <span class="timeline-date">December 2025 – Present</span>
+                <h4>Robotics Club Member</h4>
+                <p class="timeline-org">Galgotias University</p>
+                <p class="activity-desc">
+                  Collaborating with peers on robotics, embedded curiosity, and engineering problem-solving outside the classroom.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="glass-card contact-card reveal">
+          <div class="contact-info">
+            <span class="section-tag">05 // Contact</span>
+            <h2>Let's Connect</h2>
+            <p>
+              I'm actively looking for <strong>Software Development Internships</strong> and collaborative engineering projects.
+              Feel free to reach out via email or connect on LinkedIn and GitHub!
+            </p>
+
+            <div class="contact-actions">
+              <a href="mailto:sachin2108007@gmail.com" class="btn btn-primary">
+                Email Me ✉
+              </a>
+              <button type="button" class="btn btn-secondary" id="copyEmailBtn" data-email="sachin2108007@gmail.com">
+                Copy Email
+              </button>
+            </div>
+
+            <div class="contact-links">
+              <a href="https://github.com/sachinbhandari218" target="_blank" rel="noopener noreferrer">GitHub (@sachinbhandari218)</a>
+              <a href="https://www.linkedin.com/in/sachin-singh-bhandari-354355370" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://leetcode.com/u/SachinBhandari021/" target="_blank" rel="noopener noreferrer">LeetCode</a>
+              <a href="https://www.codechef.com/users/vivid_sheep_91" target="_blank" rel="noopener noreferrer">CodeChef</a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <label>
+              <span>Your Name</span>
+              <input type="text" id="senderName" placeholder="Recruiter / Developer Name" required />
+            </label>
+            <label>
+              <span>Subject</span>
+              <input type="text" id="senderSubject" placeholder="Internship Opportunity / Project Collaboration" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea id="senderMessage" rows="4" placeholder="Hi Sachin, I'd love to connect about..." required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary full-width">Open in Email Client →</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Sachin Singh Bhandari. Built for GitHub Pages.</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
